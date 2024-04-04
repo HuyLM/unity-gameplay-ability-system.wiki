@@ -1,1 +1,1 @@
-The Wiki serves as a starting point for discovering features of the Unity Gameplay Ability System and tips and tricks.
+[_Sidebar.md](https://github.com/HuyLM/unity-gameplay-ability-system/files/14860769/_Sidebar.md)
